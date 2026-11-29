@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wreckyard — Physics Sandbox</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%23b07a3e'/></svg>">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="stage">
+  <div id="canvas-wrap">
+    <canvas id="game" width="1280" height="720"></canvas>
+    <div id="hud">
+      <div class="hud-card" id="score-card">
+        <div class="hud-title">WRECKYARD</div>
+        <div class="hud-row"><span>Tower height</span><b id="hud-height">0.0 m</b></div>
+        <div class="hud-row"><span>Best height</span><b id="hud-best">0.0 m</b></div>
+        <div class="hud-row"><span>Standing</span><b id="hud-standing">0.0 s</b></div>
+        <div class="hud-row"><span>Parts</span><b id="hud-parts">0</b></div>
+      </div>
+      <div class="hud-card" id="challenge-card">
+        <div class="hud-title">CHALLENGES</div>
+        <div class="challenge" id="ch-tower"><span class="tick">☐</span> Build a tower 4 m tall</div>
+        <div class="challenge" id="ch-stand"><span class="tick">☐</span> Keep it standing 10 s</div>
+        <div class="challenge" id="ch-flag"><span class="tick">☐</span> Roll a wheel past the flag</div>
+        <div class="challenge" id="ch-wreck"><span class="tick">☐</span> Smash it with the wrecking ball</div>
+      </div>
+      <div id="banner"></div>
+      <div id="hint">Click a part below, then click the yard to place it. Drag parts to move them. R rotates · Space swings the ball</div>
+    </div>
+  </div>
+  <div id="toolbar"></div>
+  <div id="statusbar">
+    <span id="tool-label">Tool: Wood Block — click the yard to place</span>
+    <span id="status-right">Wreckyard sandbox · gravity, collisions, ropes &amp; joints · no network, all offline</span>
+  </div>
+</div>
+<script type="module" src="./js/main.js"></script>
+</body>
+</html>
